@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Northern Trails Tours</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><i class="bi bi-compass"></i> Northern Trails</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle menu"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Tours</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <button id="themeBtn" class="btn btn-sm btn-outline-light ms-lg-3" type="button"><i class="bi bi-moon-stars"></i> Theme</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+<section class="page-banner text-center"><div class="container"><h1>Destination Gallery</h1><p>Click a picture to enlarge it.</p></div></section>
+<section class="container py-5"><h2 class="visually-hidden">Pictures</h2><div class="row g-3"><div class="col-6 col-md-4"><button type="button" class="gallery-btn" data-bs-toggle="modal" data-bs-target="#lightbox"><img class="img-fluid rounded" src="images/hunza-tour.jpg" alt="Hunza Valley"></button></div><div class="col-6 col-md-4"><button type="button" class="gallery-btn" data-bs-toggle="modal" data-bs-target="#lightbox"><img class="img-fluid rounded" src="images/skardu-tour.jpg" alt="Skardu"></button></div><div class="col-6 col-md-4"><button type="button" class="gallery-btn" data-bs-toggle="modal" data-bs-target="#lightbox"><img class="img-fluid rounded" src="images/swat-tour.jpg" alt="Swat Valley"></button></div><div class="col-6 col-md-4"><button type="button" class="gallery-btn" data-bs-toggle="modal" data-bs-target="#lightbox"><img class="img-fluid rounded" src="images/naran-tour.jpg" alt="Naran Kaghan"></button></div><div class="col-6 col-md-4"><button type="button" class="gallery-btn" data-bs-toggle="modal" data-bs-target="#lightbox"><img class="img-fluid rounded" src="images/fairy-meadows.jpg" alt="Fairy Meadows"></button></div><div class="col-6 col-md-4"><button type="button" class="gallery-btn" data-bs-toggle="modal" data-bs-target="#lightbox"><img class="img-fluid rounded" src="images/neelum-tour.jpg" alt="Neelum Valley"></button></div></div></section>
+<div class="modal fade" id="lightbox" tabindex="-1" aria-labelledby="lightTitle" aria-hidden="true"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header"><h2 class="modal-title h5" id="lightTitle">Picture</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+  <div class="modal-body"><img id="lightImg" class="img-fluid" src="images/hunza-tour.jpg" alt="Enlarged destination"></div>
+</div></div></div>
+  </main>
+  <footer class="site-footer text-center py-4">
+    <p class="mb-1"><i class="bi bi-geo-alt"></i> Office 12, Blue Area, Islamabad &nbsp; <i class="bi bi-telephone"></i> 0300-0000000</p>
+    <p class="mb-0">&copy; <span id="year"></span> Northern Trails Tours</p>
+  </footer>
+  <button id="topBtn" class="btn btn-brand d-none" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
