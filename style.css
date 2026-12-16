@@ -1,0 +1,29 @@
+/* Colour scheme */
+:root { --brand: #0b6e4f; --accent: #f4a261; }
+body { font-family: 'Poppins', sans-serif; }
+
+.site-nav, .site-footer { background: var(--brand); color: #fff; }
+.nav-link.active { border-bottom: 3px solid var(--accent); }
+.page-banner { background: linear-gradient(120deg, var(--brand), #1d5f8a); color: #fff; padding: 3rem 0; }
+
+.btn-brand { background: var(--accent); color: #222; border: none; border-radius: 30px; padding: 8px 22px; transition: transform .3s; }
+.btn-brand:hover { background: #e76f51; color: #fff; transform: scale(1.05); }
+
+.tour-card { border-radius: 16px; overflow: hidden; margin: 0; transition: transform .3s, box-shadow .3s; }
+.tour-card:hover { transform: translateY(-8px); box-shadow: 0 10px 25px rgba(0,0,0,.25); }
+
+.hero-img { height: 420px; object-fit: cover; }
+.gallery-btn { border: 0; padding: 0; background: none; transition: opacity .3s; }
+.gallery-btn:hover { opacity: .75; }
+.map { width: 100%; height: 260px; border: 0; border-radius: 12px; }
+#topBtn { position: fixed; right: 20px; bottom: 20px; }
+
+/* Animation */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: none; } }
+.fade-up, .page-banner { animation: fadeUp .9s ease; }
+
+/* Small screens */
+@media (max-width: 576px) {
+  h1 { font-size: 1.6rem; }
+  .hero-img { height: 240px; }
+}
